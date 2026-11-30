@@ -1,5 +1,7 @@
 # Marketing OS
 
+**Release:** [v0.1.0](https://github.com/0merUfuk/marketing-os/releases/tag/v0.1.0) is the published first version. Its scope is described below.
+
 A local-first, evidence-grounded marketing workflow orchestrator written in Go.
 
 Marketing OS monitors durable business events, loads pinned marketing Agent Skills, uses a configured LLM for bounded analysis and drafting, validates every structured result, and stages proposed actions in GitHub Issues for human approval. It does **not** publish, send, spend, approve, or mutate external marketing systems.
@@ -132,3 +134,5 @@ The lock keeps the historical full-upstream manifest for provenance and a separa
 ## License
 
 Marketing OS is licensed under the [MIT License](LICENSE). Vendored third-party skill attribution is documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+See [release scope](CLOSURE.md).
